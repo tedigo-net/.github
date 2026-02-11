@@ -10,6 +10,6 @@
 
 ---
 
-[tedigo.com](https://tedigo.net) &nbsp;&middot;&nbsp; [Full Page](https://tedigo-net.github.io) &nbsp;&middot;&nbsp; [Contact](mailto:contact@tedigo.net)
+[getwhatnow.com](https://getwhatnow.com)
 
 </div>
